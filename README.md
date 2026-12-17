@@ -2,7 +2,7 @@
 
 ## 📋 Project Overview
 
-This end-to-end data engineering learning project builds an e-commerce lakehouse on Databricks using the Medallion Architecture (Bronze, Silver and Gold). It follows the Codebasics tutorial's design for consolidating a conventional AWS-based data pipeline into a unified data and analytics platform.
+This end-to-end data engineering learning project builds an e-commerce lakehouse on Databricks using the Medallion Architecture (Bronze, Silver and Gold). It follows the [tutorial's design](https://www.youtube.com/watch?v=761SQ9Hxbic) for consolidating a conventional AWS-based data pipeline into a unified data and analytics platform.
 
 The supplied synthetic CSV data is ingested, cleansed, transformed and modeled into analytics-ready Delta tables for sales reporting and exploration.
 
@@ -230,7 +230,7 @@ JOIN ecommerce.gold.gld_dim_products p ON i.product_id = p.product_id
 
 The view combines transaction facts with product and date dimensions.
 
-*Reference example from the linked tutorial repository (not a screenshot of this repository's execution):*
+*Reference example from the [reference project](https://github.com/Sahajahanur/E-Commerce-Data-Engineering-Project-with-Databricks) (not a screenshot of this repository's execution):*
 
 ![Reference SQL analytics view](https://github.com/user-attachments/assets/39f9bf6c-5aeb-42b0-b2f4-8125b4ae7e50)
 
@@ -336,12 +336,3 @@ Suggested business visualizations:
 | Databricks notebooks | 7 |
 
 The source covers August–October 2025. These are raw input counts, not post-transformation or independently verified Databricks execution results.
-
-## 👤 Author & Credits
-
-**Sunny Rai** — tutorial-based data engineering portfolio project.
-
-- Original tutorial: [Codebasics Databricks E-Commerce Data Engineering Project](https://www.youtube.com/watch?v=761SQ9Hxbic)
-- Reference repository and illustrative screenshots: [Sahajahanur/E-Commerce-Data-Engineering-Project-with-Databricks](https://github.com/Sahajahanur/E-Commerce-Data-Engineering-Project-with-Databricks)
-
-The project uses supplied tutorial assets with redistribution permission and synthetic data. The original notebooks and datasets are preserved unchanged. This is a learning project; production deployment, dashboard creation and runtime results have not been independently verified.
